@@ -4,7 +4,7 @@ layout: blog
 category: news
 cover: ./kaggle-rank1.webp
 date: "2026-04-29"
-author: GeekPie
+author: Henry
 summary: 2026 年 4 月，由原 GeekPie 数据科学方向孵化创立的兄弟社团 DataTech 主导组建的战队，从 Kaggle Deep Past Challenge 全球 2673 支队伍、3311 名开发者中脱颖而出，斩获全球总冠军。
 source: 上海科技大学官网 / 信息科学与技术学院
 sourceUrl: https://www.shanghaitech.edu.cn/2026/0429/c1001a1121481/page.htm

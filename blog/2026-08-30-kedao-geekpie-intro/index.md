@@ -4,7 +4,7 @@ layout: blog
 category: announcement
 cover: ./kedao-cover.webp
 date: "2026-08-30"
-author: GeekPie
+author: Henry
 summary: 科道书院发布 2026 年度 GeekPie_ 技术社团推介：创立十二年来，这个“因热爱而聚，为创造而生”的社团持续深耕 AI、超算、软硬件与系统安全，面向新生开放招新。
 source: 上海科技大学科道书院公众号
 sourceUrl: https://mp.weixin.qq.com/s/AAm1diwSJ7rQ-g1ZFgW9RQ

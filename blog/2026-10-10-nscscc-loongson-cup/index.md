@@ -4,7 +4,7 @@ layout: blog
 category: news
 cover: ./loongson-team.webp
 date: "2026-10-10"
-author: GeekPie
+author: Henry
 summary: 2026 年全国大学生计算机系统能力大赛 CPU 设计赛（龙芯杯）全国总决赛落幕，GeekPie_ 与 GeekPie_2 两支本科生队伍凭借自研 SpinalHDL 乱序处理器与完整 Linux 5.14 X11 桌面系统，分获团体赛二等奖与三等奖。
 source: 上海科技大学信息科学与技术学院 / 科道书院公众号
 sourceUrl: https://sist.shanghaitech.edu.cn/2026/1010/c2858a1127936/page.htm

@@ -4,7 +4,7 @@ layout: blog
 category: news
 cover: ./hpc-hero.jpg
 date: "2026-09-25"
-author: GeekPie_HPC
+author: Henry
 summary: SC26 国际超算大会官方博客发布 SCC Connect 参赛队伍专题介绍，上海科技大学 GeekPie_HPC 超算战队继续代表学校登上国际舞台，在 SC25 老队员带领下吸纳大一、大二新生组建新一届阵容。
 source: SC26 Official Blog (supercomputing.org)
 sourceUrl: https://sc26.supercomputing.org/2026/09/rising-stars-of-hpc-meet-the-scc-connect-teams/

@@ -4,7 +4,7 @@ layout: blog
 category: recap
 cover: ./techathon-cover.webp
 date: "2026-11-01"
-author: GeekPie
+author: Henry
 summary: 10 月 16 日至 18 日，GeekPie_ 技术协会与 T.I.E 科技创业社共同组织上科大首届黑客松 TECHATHON 2026：全校 150 余名同学、43 支队伍在 48 小时内极限共创，GeekPie 同时自主研发全场倒计时、路演计时与评审计分系统。
 source: 上海科技大学官网 / 科道书院
 sourceUrl: https://www.shanghaitech.edu.cn/2026/1104/c1001a1129184/page.htm
