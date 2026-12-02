@@ -1,6 +1,7 @@
 ---
 title: Paint2025 新年绘板
 layout: event
+cover: ./paint2025.webp
 date: 2025-12-21
 place: SIST 1B-203
 start: 2025-12-22T12:00:00+08:00
@@ -40,4 +41,4 @@ Paint2025 是一个多人在线协作的画布（灵感来自 r/place）——�
 
 来吧，把你的像素留在校园的地图上，让我们在新年一起回顾这张属于上科大的 2025。
 
-![Poster](./paint2025.png)
+![Poster](./paint2025.webp)

@@ -1,6 +1,7 @@
 ---
 title: macOS 环境下 OpenClaw 完全部署与配置教程
 layout: blog
+category: tech
 date: 2026-03-10
 author: Henry
 summary: 本文记录了在 macOS 环境下安装 OpenClaw 的完整过程，包含 Homebrew 自动化安装、Node.js 环境配置、Gateway 服务启动，以及常用命令和插件管理的详细步骤。
@@ -27,11 +28,11 @@ OpenClaw 是一款强大的开源 AI Agent 工具，相比 Windows 环境，macO
 #### 如何查看自己的 macOS 版本？
 1. 打开终端（也叫Terminal）
 
-![终端图片](./terminal.png)
+![终端图片](./terminal.webp)
 
 2. 输入```sw_vers```并回车，```ProductVersion```后的即为版本号
 
-![版本号](./macos-version.png)
+![版本号](./macos-version.webp)
 
 ### 2. 检查 Homebrew
 
@@ -107,7 +108,7 @@ openclaw onboard --flow quickstart
 在连续的风险提示与初始询问中：
 - 看到 `I understand this is powerful and inherently risky. Continue?`，请选择 `Yes`。
 
-![风险确认](./risk-confirm-macos.png)
+![风险确认](./risk-confirm-macos.webp)
 
 后续配置项建议按需简化（可使用最小化跑通再深层配置）：
 - **模型/Model**：选择所需模型，若暂未准备 API 可选 `skip for now`。
@@ -118,23 +119,23 @@ openclaw onboard --flow quickstart
   1. 打开浏览器前往 [MiniMax 开发者平台 (platform.minimaxi.com)](https://platform.minimaxi.com/)，并通过手机号快速注册/登录。
   2. 登录后，在页面右上角中找到并点击 **账户管理** ，左侧栏选择 **接口密钥** ，
      
-     ![MiniMax 控制台配置 API Keys](./minimax-api-keys.png)
+     ![MiniMax 控制台配置 API Keys](./minimax-api-keys.webp)
   3. 点击 **创建新的 API Key** 或 **+ 新建**，给这个 Key 随意命名（比如 "OpenClaw"）并确认。
   4. 系统会生成一串以 `sk-` 开头的密钥。**该密钥仅会完整显示一次**，请务必立刻**复制并妥善保存**至密码管理器或安全位置，切勿发给他人。
      
-     ![获取并复制 API Key](./minimax-sk-key.png)
+     ![获取并复制 API Key](./minimax-sk-key.webp)
 
-![API Key配置](./api-key-config-macos.png)
+![API Key配置](./api-key-config-macos.webp)
 
 - **Select Channel/Search Provider/Skills***：可以先 `skip for now`，先验证安装完成，后续单独配置。
 
 - **Hooks**：全部勾选。上下箭头选择，空格选中/取消选中，回车提交。
 
-![hooks设置](./hooks-config-macos.png)
+![hooks设置](./hooks-config-macos.webp)
 
 - **Hatch your bot**：选择 `open in web ui`，将启动网关服务并在浏览器弹出控制台页面 `http://127.0.0.1:18789/`。控制台启动完成并可发消息回复，即代表基础运行成功。*(注：目前 Web UI 界面仍处于早期阶段，体验还不是很完善。对于熟悉命令行的用户，强烈推荐使用命令行交互，后续可通过终端输入 `openclaw tui` 进入。)*
 
-![Web控制台](./openclaw-web-macos.png)
+![Web控制台](./openclaw-web-macos.webp)
 
 你可以在 Web UI 中：
 - 发送消息与 AI 对话
@@ -166,7 +167,7 @@ openclaw health
 2. 在对话框中输入 `/model`（或者 `/models`）并回车。
 3. 使用键盘的上下方向键挑选想要的模型，最后回车确认，即可切换成功。
 
-![动态切换模型](./change-model-macos.png)
+![动态切换模型](./change-model-macos.webp)
 
 ---
 

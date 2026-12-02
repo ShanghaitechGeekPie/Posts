@@ -1,6 +1,8 @@
 ---
 title: 与科技同行，与未来共新
 layout: blog
+category: announcement
+cover: ./paint2025-result.webp
 summary: 极境未殇，客聚众望；星河如炬，派写新章。GeekPie 祝你新年快乐！
 date: 2026-01-01
 author: GeekPie
@@ -33,4 +35,4 @@ tags:
 
 —— GeekPie 社团，2026 年 1 月 1 日
 
-![Paint2025 Result](./paint2025-result.png)
+![Paint2025 Result](./paint2025-result.webp)

@@ -1,10 +1,14 @@
 ---
 title: "GeekPie 成员勇夺小红书 48 小时黑客松软件赛道一等奖！"
 layout: blog
-date: "2026-03-15"
+category: news
+cover: ./2026-redhackathon-final.webp
+date: "2026-04-10"
 author: GeekPie
 summary: 由小红书举办的黑客松巅峰赛于 4 月 10 日落幕。由 GeekPie 前任社长贺泽邦和 DataTech（原 GeekPie 数据科学方向）社长洪沐天及他们的团队开发的 ChicChic 夺得软件赛道一等大奖及 50000 元奖金。
-draft: true
+source: 上海科技大学官网 / 信息科学与技术学院
+sourceUrl: https://www.shanghaitech.edu.cn/2026/0430/c1001a1121511/page.htm
+draft: false
 tags:
   - GeekPie
   - DataTech
@@ -17,7 +21,7 @@ tags:
 
 2026 年 4 月 10 日，由小红书举办的 **“2026 小红书黑客松巅峰赛”** 圆满落幕。由信息学院两大科技社团的领军人物—— GeekPie 前任社长 **贺泽邦** 和 DataTech（原 GeekPie 数据科学方向）社长 **洪沐天** 及他们的团队“当理发遇上 Token 上限”开发的 ChicChic 夺得软件赛道一等大奖，并囊获 50000 元奖金。这也是 GeekPie 再一次在全国性黑客松拿下头筹奖金。
 
-![2026 小红书黑客松巅峰赛颁奖现场，由 Monolith 创始人曹曦（左一）颁奖。贺泽邦（左二）、洪沐天（右一）及队长余亮（右二）上台领奖](2026-redhackathon-final.jpeg)
+![2026 小红书黑客松巅峰赛颁奖现场，由 Monolith 创始人曹曦（左一）颁奖。贺泽邦（左二）、洪沐天（右一）及队长余亮（右二）上台领奖](./2026-redhackathon-final.webp)
 
 本次黑客松巅峰赛是小红书科技薯主办的第一次黑客松，此届更是有超过 62% 的 00 后选手同台竞争。来自五湖四海的开发者齐聚一堂，在 48 小时的严格限制下，不许提前制作，从零开发一个完整的 MVP 并由各大评委打分。其中软硬件赛道的前五可以前往决赛进行最终的路演并角逐巨额奖金。
 
@@ -31,13 +35,13 @@ tags:
 
 作为上海科技大学最大的科技社团，[GeekPie](https://geekpie.club) 早就与黑客松深深的绑定在了一起。早在 2016 年，GeekPie 社团创始人吕文涛等本科生就曾代表上科大在黑客松取得佳绩。黑客松动辄数万元的奖金，成为了 GeekPie 一代又一代成员赚取“零花钱”的生活回忆。
 
-![2016 年，GeekPie 团队（吕文涛、袁蕴哲、刘永豪、周杨）凭借 Nearby 夺得 i-Lab & 微软黑客松二等奖](./geekpie-2016.png)
+![2016 年，GeekPie 团队（吕文涛、袁蕴哲、刘永豪、周杨）凭借 Nearby 夺得 i-Lab & 微软黑客松二等奖](./geekpie-2016.webp)
 
-![2016 年，GeekBeta 团队（石嘉禾、谢志强、夏寅岑、张家健、曹逸凡）凭借 Angry Trash Bin 获得三等奖](./geekbeta-2016.png)
+![2016 年，GeekBeta 团队（石嘉禾、谢志强、夏寅岑、张家健、曹逸凡）凭借 Angry Trash Bin 获得三等奖](./geekbeta-2016.webp)
 
 [DataTech 社团](https://www.datatech.club) 由前 GeekPie 数据科学方向孵化而来，由 GeekPie 社员、22 届本科生洪沐天创立。早在 GeekPie 时期，团队就获得 ADIA Lab 因果发现挑战赛第三名。至今短短几年的创立时间却也已包揽各大奖项，游走于 kaggle 等知名数据科学竞赛中。
 
-![DataTech 社团荣获 Kaggle Deep Past Challenge - Translate Akkadian to English 冠军](./datatech-deep-past.png)
+![DataTech 社团荣获 Kaggle Deep Past Challenge - Translate Akkadian to English 冠军](./datatech-deep-past.webp)
 
 社团的发展也与学院的支持密不可分，依托上海科技大学信息学院，GeekPie / DataTech 社团拥有充足的算力资源可供自由调度，社团成员申请即可使用，这也大大增强了社团在各大科学研究、超算比赛和数据科学竞赛上的积极性与活跃度。本次小红书竞赛中，社团也充分利用了学校的高性能 GPU 资源，在此之上搭建了 ChicChic 的发丝建模到发型迁移的整套工作流，为创新能力的施展提供了充分的平台和资源保障。
 
@@ -51,8 +55,8 @@ GeekPie 前社长贺泽邦，同时也是 GeekPie_HPC 超算队队长、GeekPie_
 
 DataTech 社长洪沐天，则发挥数据科学的专长，在数小时内复现了 GaussianHaircut 的部分功能的同时，训练了专属于发型的识别和机器学习推荐系统。在本次应用开发中扛起了算法工程师的大旗。
 
-![ChicChic 荣获本次软件赛道一等奖（图片来源：科技薯）](./chic-chic.jpeg)
+![ChicChic 荣获本次软件赛道一等奖（图片来源：科技薯）](./chic-chic.webp)
 
 创新永不过期，真爱不会变质。未来 GeekPie 与 DataTech 将继续带领社团角逐各类黑客松，驰骋更多的赛场，留下上海科技大学的辉煌旗帜！
 
-![图为 2026 年 4 月 10 日零点，团队击鼓鸣金，宣告 48 小时开发结束](./2026-end.jpeg)
+![图为 2026 年 4 月 10 日零点，团队击鼓鸣金，宣告 48 小时开发结束](./2026-end.webp)
