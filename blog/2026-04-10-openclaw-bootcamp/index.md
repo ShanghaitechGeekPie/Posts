@@ -4,7 +4,7 @@ layout: blog
 category: recap
 cover: ./openclaw-camp-demo.webp
 date: "2026-04-10"
-author: GeekPie
+author: Henry
 summary: 4 月 8 日，上科大 OpenClaw 实战特训营首场培训吸引线上线下近 350 名师生参与。继 3 月连续推出多篇部署与安全指南后，GeekPie 成员受邀登台分享校内 OpenClaw 自动化实战案例，本文同步汇总社团三部曲教程。
 source: 上海科技大学官网 / 图书信息中心
 sourceUrl: https://www.shanghaitech.edu.cn/2026/0706/c1001a1125123/page.htm

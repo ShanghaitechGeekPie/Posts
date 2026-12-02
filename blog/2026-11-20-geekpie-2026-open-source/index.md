@@ -4,7 +4,7 @@ layout: blog
 category: tech
 cover: ./opensource-cover.webp
 date: "2026-11-20"
-author: GeekPie
+author: Henry
 summary: 盘点 2026 年 GeekPie_ 社团与核心成员在 GitHub 持续产出的开源工程：全平台校园客户端 TechPie、EAMS 选课重构脚本 BetterEAMS、校园 MCP 与大模型工具链，以及龙芯杯 LA32R 乱序核与 Linux 5.14 全栈开源仓库。
 source: GitHub @ShanghaitechGeekPie
 sourceUrl: https://github.com/ShanghaitechGeekPie

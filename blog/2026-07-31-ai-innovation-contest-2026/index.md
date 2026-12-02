@@ -4,7 +4,7 @@ layout: blog
 category: recap
 cover: ./ai-contest-roadshow.jpg
 date: "2026-07-31"
-author: GeekPie
+author: Henry
 summary: 7 月 30 日，上海科技大学第二届 AI 智能创新应用大赛总决赛在图书馆落幕。GeekPie 与兄弟社团 DataTech 全程协办，助力 88 支报名队伍中的 16 支团队站上决赛舞台；GeekPie 成员参与的 FoundIt 团队凭借校园智能失物招领平台荣获三等奖。
 source: 上海科技大学官网
 sourceUrl: https://www.shanghaitech.edu.cn/2026/0731/c1001a1126080/page.htm
