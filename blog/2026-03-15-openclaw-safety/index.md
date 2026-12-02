@@ -1,6 +1,7 @@
 ---
 title: "OpenClaw 安全总结：供应链攻击、配置指南与安全指引"
 layout: blog
+category: tech
 date: "2026-03-15"
 author: "Henry"
 summary: 本文将结合 OpenClaw 历史上著名的供应链攻击事件，以及北京大学计算中心最新发布的安全指引，为您详细梳理 OpenClaw 的安全风险及最佳实践。

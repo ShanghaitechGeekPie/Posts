@@ -1,6 +1,7 @@
 ---
 title: HPCGame 3rd
 layout: event
+cover: ./hpcgame3rd.webp
 date: 2026-01-16
 start: 2026-02-01T11:00:00+08:00
 end: 2026-02-08T23:59:00+08:00
@@ -30,7 +31,7 @@ tags:
 - 本次比赛设有附加赛，时间为 2 月 10 日 12:00 至 3 月 3 日 23:59，部分挑战性较大、无法完整放入正式比赛的赛题会拆分成简单部分放入正式赛、较难部分作为附加赛赛题。附加赛可两人组队，欢迎同学们挑战。
 - 请加入选手交流QQ群：679550783。
 
-![HPCGame 3rd](./hpcgame3rd.png)
+![HPCGame 3rd](./hpcgame3rd.webp)
 
 - - -
 

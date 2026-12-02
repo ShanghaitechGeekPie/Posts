@@ -1,6 +1,7 @@
 ---
 title: Windows 环境下 OpenClaw 完全部署与配置教程
 layout: blog
+category: tech
 date: 2026-03-09
 author: Henry
 summary: 本文记录了在 Windows 环境下安装 OpenClaw 的完整过程，包含环境依赖配置、常见的网络及权限报错排查，以及接入 DeepSeek/豆包大模型、飞书平台的详细步骤。
@@ -30,11 +31,11 @@ OpenClaw 是近期备受关注的开源 AI Agent 工具，但官方对 Windows �
 
 安装过程保持默认并一路 Next 即可。
 
-![nvm安装界面](./nvm-install.png)
+![nvm安装界面](./nvm-install.webp)
 
 安装成功后，请使用**管理员身份**打开 PowerShell，执行 `nvm version` 验证安装。
 
-![nvm version验证](./nvm-version.png)
+![nvm version验证](./nvm-version.webp)
 
 ### 2. 配置 Node.js 22.22.0 环境
 
@@ -50,7 +51,7 @@ nvm use 22.22.0
 
 安装并启用成功后，终端会打印类似 `Now using node v22.22.0` 的系统提示。
 
-![Node安装成功](./node-success.png)
+![Node安装成功](./node-success.webp)
 
 ---
 
@@ -99,7 +100,7 @@ openclaw onboard --flow quickstart
 在连续的风险提示与初始询问中：
 - 看到 `I understand this is powerful and inherently risky. Continue?`，请选择 `Yes`。
 
-![风险确认](./risk-confirm.png)
+![风险确认](./risk-confirm.webp)
 
 后续配置项建议按需简化（可使用最小化跑通再深层配置）：
 - **模型/Model**：选择所需模型，若暂未准备 API 可选 `skip for now`。
@@ -110,23 +111,23 @@ openclaw onboard --flow quickstart
   1. 打开浏览器前往 [MiniMax 开发者平台 (platform.minimaxi.com)](https://platform.minimaxi.com/)，并通过手机号快速注册/登录。
   2. 登录后，在页面右上角中找到并点击 **账户管理** ，左侧栏选择 **接口密钥** ，
      
-     ![MiniMax 控制台配置 API Keys](./minimax-api-keys.png)
+     ![MiniMax 控制台配置 API Keys](./minimax-api-keys.webp)
   3. 点击 **创建新的 API Key** 或 **+ 新建**，给这个 Key 随意命名（比如 "OpenClaw"）并确认。
   4. 系统会生成一串以 `sk-` 开头的密钥。**该密钥仅会完整显示一次**，请务必立刻**复制并妥善保存**至密码管理器或安全位置，切勿发给他人。
      
-     ![获取并复制 API Key](./minimax-sk-key.png)
+     ![获取并复制 API Key](./minimax-sk-key.webp)
 
-![API Key配置](./api-key-config.png)
+![API Key配置](./api-key-config.webp)
 
 - **Select Channel/Search Provider/Skills**：官方建议 Windows 原生最好通过 WSL2 运行飞书等 IM 插件，因此在此步骤的连接频段建议先 `skip`，后续单独安装管理。
 
-![跳过通讯配置](./skip-channel.png)
+![跳过通讯配置](./skip-channel.webp)
 
 - **Hooks**：全部勾选。上下箭头选择，空格选中/取消选中，回车提交。
 
 - **Hatch your bot**：选择 `open in web ui`，将启动网关服务并在浏览器弹出控制台页面 `http://127.0.0.1:18789/`。控制台启动完成并可发消息回复，即代表基础运行成功。*(注：目前 Web UI 界面仍处于早期阶段，体验还不是很完善。对于熟悉命令行的用户，强烈推荐使用命令行交互，后续可通过终端输入 `openclaw tui` 进入。)*
 
-![Web控制台](./openclaw-web.png)
+![Web控制台](./openclaw-web.webp)
 
 ---
 
@@ -154,7 +155,7 @@ openclaw health
 2. 在对话框中输入 `/model`（或者 `/models`）并回车。
 3. 使用键盘的上下方向键挑选想要的模型，最后回车确认，即可切换成功。
 
-![动态切换模型](./change-model.png)
+![动态切换模型](./change-model.webp)
 
 ---
 
@@ -166,14 +167,14 @@ openclaw health
 openclaw plugins install @m1heng-clawd/feishu
 ```
 
-![安装飞书插件](./install-feishu-plugin.png)
+![安装飞书插件](./install-feishu-plugin.webp)
 
 ### 2. 飞书开放平台新建应用与配置
 访问 [飞书开放平台](https://open.feishu.cn/) 创建应用，开启机器人功能，并获取 **App ID** 与 **App Secret**，在 OpenClaw 设置对应项时输入。
 
-![创建应用](./create-app.png)
+![创建应用](./create-app.webp)
 
-![创建应用凭证](./create-app-credentials.png)
+![创建应用凭证](./create-app-credentials.webp)
 
 ### 3. 配置权限与事件
 - **批量导入权限**：寻找“权限管理” -> “批量导入导出权限”，导入json权限。
@@ -207,7 +208,7 @@ openclaw plugins install @m1heng-clawd/feishu
 - **事件订阅**：在“事件与回调”内，订阅方式改为 **使用长连接接收事件**，并点击添加事件 `im.message.receive_v1`。
   *(注：若开启长连接提示失败，请确认 openclaw gateway 在后台正常 running，或者等待几分钟后重试保存)*
 
-![事件订阅与长连接](./event-subscription.png)
+![事件订阅与长连接](./event-subscription.webp)
 
 ### 4. 发布应用并在飞书连通
 一切配置就绪后，在飞书开发者“版本管理与发布”中提交版本。随后在飞书中直接搜索该机器人发起对话。
