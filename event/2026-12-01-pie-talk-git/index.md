@@ -1,11 +1,17 @@
 ---
 title: "Pie Talk：Git、Jujutsu 与开源贡献——以 nixpkgs 为例"
 layout: event
+series: pie-talk
+episode: 1
 cover: ./cover.webp
 date: "2026-12-01"
 place: 上海科技大学信息学院学生活动中心
-summary: GeekPie Pie Talk 技术分享活动，围绕 Git、新一代版本控制工具 Jujutsu（jj）与大型开源社区贡献流程展开，结合 nixpkgs 实践案例分享工程工作流。
+slides: ./slides.md
+video: https://public.garage.services.geekpie.club/pie-talk/2026-12-01-git/recording.mp4
+captions: https://public.garage.services.geekpie.club/pie-talk/2026-12-01-git/subtitles.zh.vtt
+summary: GeekPie Pie Talk 第一期技术分享，围绕 commit graph、Git 与新一代版本控制工具 Jujutsu（jj），以及以 nixpkgs 为例的完整开源社区贡献流程展开。
 guest:
+  - Prince213/赵思哲 · 主讲
   - ShanghaitechGeekPie/主办
 tags:
   - GeekPie

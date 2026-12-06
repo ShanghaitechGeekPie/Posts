@@ -1,0 +1,32 @@
+.slidev-layout {
+  background-color: #e3ebfe;
+  background-image:
+    linear-gradient(rgb(245 248 255 / 0.84), rgb(245 248 255 / 0.86)),
+    url("./nix-wallpaper-nineish.src.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.slidev-layout.cover,
+.slidev-layout.section,
+.slidev-layout.center {
+  background-image:
+    linear-gradient(rgb(245 248 255 / 0.45), rgb(245 248 255 / 0.58)),
+    url("./nix-wallpaper-nineish.src.svg");
+}
+
+html.dark .slidev-layout {
+  background-color: #151515;
+  background-image:
+    linear-gradient(rgb(18 18 22 / 0.78), rgb(18 18 22 / 0.84)),
+    url("./nix-wallpaper-nineish-dark-gray.svg");
+}
+
+html.dark .slidev-layout.cover,
+html.dark .slidev-layout.section,
+html.dark .slidev-layout.center {
+  background-image:
+    linear-gradient(rgb(12 12 16 / 0.36), rgb(12 12 16 / 0.54)),
+    url("./nix-wallpaper-nineish-dark-gray.svg");
+}

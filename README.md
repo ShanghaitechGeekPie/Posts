@@ -51,6 +51,11 @@ end: 2026-03-13T15:00:00+08:00
 duration: milestone # milestone | continuous
 place: SIST 1B-203
 link: https://example.com # 可选：报名或赛事官网链接
+series: pie-talk # 可选：所属系列专栏（设为 pie-talk 时将聚合至 /pie-talk）
+episode: 1 # 可选：系列期数（配合 series 使用）
+slides: ./slides.md # 可选：Slidev 源码相对路径或外部 Slides URL（./slides.md 会在主站构建时自动编译为交互网页）
+video: https://public.garage.services.geekpie.club/pie-talk/2026-12-01-git/recording.mp4 # 可选：全程录屏直链（Garage 对象存储 MP4 或 WebM）
+captions: https://public.garage.services.geekpie.club/pie-talk/2026-12-01-git/subtitles.zh.vtt # 可选：WebVTT 字幕文件链接
 summary: 活动简介
 guest:
   - GitHubID/主讲人 # 会尝试加载 GitHub 头像
