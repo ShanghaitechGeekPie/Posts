@@ -9,8 +9,10 @@ duration: continuous
 place: 上海科技大学
 summary: 面向全校同学的效率工具与自动化实践主题分享，通过 90 分钟现场演示与问答，介绍跨平台传输、学术排版、密码管理与桌面效率工具链。
 guest:
+  - Maotechh/李翰泽 · 分享嘉宾
   - Prince213/赵思哲 · 分享嘉宾
-  - /陈豪、刘林嘉、李翰泽/分享嘉宾
+  - Honahec/陈豪 · 分享嘉宾
+  - CNDY1390/刘林嘉 · 分享嘉宾
   - ShanghaitechGeekPie/分享组织
 tags:
   - GeekPie
