@@ -1,0 +1,230 @@
+/* Minimalist Swiss / Engineering Aesthetic for Slidev */
+
+:root {
+  --ink: #0f172a;
+  --ink-soft: #334155;
+  --muted: #64748b;
+  --subtle: #94a3b8;
+  --hairline: #e2e8f0;
+  --surface: #f8fafc;
+  --accent-red: #dc2626;
+  --accent-blue: #2563eb;
+  --accent-emerald: #059669;
+  --accent-amber: #d97706;
+  --font-sans: 'Source Han Sans SC', 'PingFang SC', 'Helvetica Neue', sans-serif;
+  --font-mono: 'Menlo', 'SF Mono', ui-monospace, monospace;
+}
+
+.slidev-layout {
+  background: #ffffff;
+  color: var(--ink);
+  font-family: var(--font-sans);
+  padding: 2.25rem 3.4rem;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.slidev-layout h1 {
+  font-size: 1.85rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+  text-wrap: balance;
+  color: var(--ink);
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+/* Clean typographic inline code inside H1 & prose */
+.slidev-layout h1 code {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  font-weight: 700;
+  color: inherit;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+.slidev-layout h1 code::before,
+.slidev-layout h1 code::after {
+  content: none !important;
+}
+
+.slidev-layout :not(pre):not(h1) > code {
+  font-family: var(--font-mono);
+  font-size: 0.86em;
+  font-weight: 600;
+  color: #1e293b;
+  background: #f1f5f9;
+  border-radius: 4px;
+  padding: 0.08em 0.34em;
+}
+
+/* Architectural Swiss left-aligned section dividers */
+.slidev-layout.section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start !important;
+  text-align: left !important;
+  padding: 2.8rem 4.1rem;
+}
+
+.slidev-layout.section > div,
+.slidev-layout.section h1,
+.slidev-layout.section h2,
+.slidev-layout.section p {
+  text-align: left !important;
+  width: 100%;
+}
+
+.slidev-layout.section h1 {
+  font-size: 2.85rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.18;
+  color: var(--ink);
+  margin-top: 0.35rem;
+  margin-bottom: 0.7rem;
+}
+
+.slidev-layout.section h2 {
+  font-size: 1.22rem;
+  font-weight: 500;
+  color: var(--muted);
+  letter-spacing: -0.005em;
+  margin: 0;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding-bottom: 0.9rem;
+  margin-bottom: 0.75rem;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.section-num {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--accent-red);
+}
+
+.section-num-blue {
+  color: var(--accent-blue);
+}
+
+.meta-line {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+.hero-num {
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.callout {
+  border-left: 2px solid #94a3b8;
+  padding-left: 0.9rem;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  text-wrap: pretty;
+  color: var(--ink-soft);
+}
+
+.caption {
+  font-size: 0.82rem;
+  color: var(--muted);
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.spec-strip {
+  display: flex;
+  flex-wrap: nowrap;
+  white-space: nowrap;
+  align-items: center;
+  gap: 0.5rem;
+  border-top: 1px solid var(--hairline);
+  padding-top: 0.65rem;
+  margin-top: 0.95rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+/* Crisp code & terminal output blocks for projector readability */
+.slidev-code {
+  font-family: var(--font-mono) !important;
+  font-size: 0.84rem !important;
+  line-height: 1.65 !important;
+  padding: 0.95rem 1.2rem !important;
+  border-radius: 8px !important;
+  border: 1px solid #cbd5e1 !important;
+  background: #f8fafc !important;
+}
+
+.slidev-code .line {
+  transition: opacity 0.25s ease, background-color 0.25s ease;
+}
+
+.slidev-code .line.slidev-code-dishonored {
+  opacity: 0.3;
+}
+
+.slidev-code:has(.slidev-code-dishonored) .line.slidev-code-highlighted {
+  background: rgba(37, 99, 235, 0.09);
+  border-radius: 4px;
+}
+
+/* Clean hairline-only tables with tabular numerals */
+.slidev-layout table {
+  border-collapse: collapse;
+  width: 100%;
+  font-variant-numeric: tabular-nums;
+}
+
+.slidev-layout th {
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-wrap: balance;
+  color: var(--muted);
+  border-bottom: 1.5px solid #cbd5e1;
+  padding: 0.52rem 0.7rem;
+  text-align: left;
+}
+
+.slidev-layout td {
+  border-bottom: 1px solid #f1f5f9;
+  padding: 0.58rem 0.7rem;
+  vertical-align: middle;
+}
+
+/* Subtle refined links */
+.slidev-layout a {
+  color: var(--ink-soft);
+  text-decoration: none;
+  border-bottom: 1px solid #cbd5e1 !important;
+  padding-bottom: 1px;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.slidev-layout a:hover {
+  color: var(--accent-blue);
+  border-bottom-color: var(--accent-blue) !important;
+}
+
+:root,
+html.dark:root {
+  color-scheme: only light;
+  --geekpie-slides-color-schema: light;
+}
