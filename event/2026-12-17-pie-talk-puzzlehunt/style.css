@@ -1,0 +1,5 @@
+:root,
+html.light:root {
+  color-scheme: only dark;
+  --geekpie-slides-color-schema: dark;
+}

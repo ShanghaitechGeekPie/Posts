@@ -9,7 +9,8 @@ start: "2026-12-17T13:00:00+08:00"
 end: "2026-12-17T14:00:00+08:00"
 duration: continuous
 place: 上海科技大学信息学院 SIST 1A-200
-summary: GeekPie Pie Talk 第三期，由岳明琨（@Jerry-1031）主讲，介绍 Puzzlehunt 解谜寻宝活动的基本玩法与常见思路。
+slides: ./slides.md
+summary: GeekPie Pie Talk 第三期，由岳明琨（@Jerry-1031）主讲，介绍 Puzzlehunt 的基本玩法与常见思路。
 guest:
   - Jerry-1031/岳明琨 · 主讲
   - ShanghaitechGeekPie/主办
@@ -20,9 +21,17 @@ tags:
 draft: false
 ---
 
-**Pie Talk EP.03** 于 2026 年 12 月 17 日（周四）13:00–14:00 在上海科技大学信息学院 **SIST 1A-200** 举行，由 **岳明琨**（[@Jerry-1031](https://github.com/Jerry-1031)）主讲。
+**Pie Talk EP.03** 于 2026 年 12 月 17 日（周四）13:00–14:00 在上海科技大学信息学院 **SIST 1A-200** 举行，由 **岳明琨**（[@Jerry-1031](https://github.com/Jerry-1031)）主讲（可[下载 PDF 版课件](./slides.pdf)，46 页 / 3.6 MB）。
 
 ![Pie Talk Series #3 活动海报](./poster.webp)
+
+## 分享简介
+
+本期分享从解题者视角切入，在无需深挖晦涩概念的前提下带领听众轻松入门 **Puzzlehunt**（对谜题审美与创作理论感兴趣的同学，可延伸阅读北大谜协《解与构》）：
+
+- **中心主题**：探讨 Puzzlehunt 与 CTF 如何共享“信息隐藏与规则破译”的底层内核，并在“思维电波”与“计算机工程实战”上各有侧重；
+- **跨媒介实例**：通过纸笔逻辑变种（如数桥）、《谜色星期五》、P&KU《月照纱窗》、音游解谜、ARG 及 GeekPie 招新赛题目，展现不同媒介背后相通的解谜逻辑；
+- **三步解题心法**：结合经典题目拆解 **观察（Observation）→ 执行（Implementation）→ 提取（Extraction）** 的常见解题路径。
 
 ## 活动海报里的热身题
 
@@ -36,5 +45,3 @@ draft: false
 按可通行路径依次经过 `J`、`O`、`Y`，拼出来是 **`JOY`**。
 
 </details>
-
-> 注：本期目前暂仅归档活动海报，后续如补充主讲课件或录像资料将再行更新。
